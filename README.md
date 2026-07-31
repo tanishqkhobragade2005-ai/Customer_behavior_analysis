@@ -101,7 +101,3 @@ Customer-Behavior-Analytics/
 ├── Report/
 ├── Presentation/
 └── README.md
-
-**Author**
-
-Diya Katariya
